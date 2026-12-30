@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asmita Samanta — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Asmita Samanta, B.Tech Computer Science and Engineering student at Asansol Engineering College, focused on Data Analytics, AI Development, and Data Science."
+    />
+    <meta property="og:title" content="Asmita Samanta — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Asmita Samanta, B.Tech Computer Science and Engineering student at Asansol Engineering College, focused on Data Analytics, AI Development, and Data Science."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply saved theme before first paint to prevent light/dark flash
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFC] text-slate-900 dark:bg-[#09090B] dark:text-[#F4F4F6] antialiased selection:bg-blue-600/25 selection:text-blue-600 dark:selection:text-blue-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
